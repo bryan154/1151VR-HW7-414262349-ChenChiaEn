@@ -3,6 +3,8 @@ using UnityEngine;
 
 public class CoinFactory : MonoBehaviour
 {
+    [SerializeField] private GameRound round;
+
     public GameObject goldPrefab;
     public GameObject silverPrefab;
     public GameObject copperPrefab;
@@ -24,6 +26,9 @@ public class CoinFactory : MonoBehaviour
 
     void Update()
     {
+        if (round != null && round.IsOver)
+            return;
+
         delta += Time.deltaTime;
 
         if (delta >= interval)
@@ -64,6 +69,6 @@ public class CoinFactory : MonoBehaviour
         );
 
         // 設定錢幣掉落速度
-        coin.GetComponent<CoinController>().speed = speed;
+        coin.GetComponent<CoinController>().Initialize(round, speed);
     }
 }
