@@ -87,27 +87,15 @@ Money 與 Timer 顯示介面。
 
 ## 六、專案截圖
 
-待補充。
+<img width="1277" height="658" alt="image" src="https://github.com/user-attachments/assets/ab48ceda-a592-4ded-96be-ac62bc0d1075" />
+
 
 ## 七、影片展示
 
-YouTube：待補充。
+YouTube：https://youtu.be/Twmyd7Di6sE
 
-## 八、製作進度
+## 八、github連結
 
-- [x] 建立 Unity 3D 專案
-- [x] 建立 3D 角色
-- [x] 角色移動
-- [x] 三種錢幣
-- [x] 錢幣掉落
-- [x] 碰撞偵測
-- [x] Prefab
-- [x] Factory
-- [x] Money UI
-- [x] Timer UI
-- [ ] GameDirector
-- [ ] 遊戲結束功能
-- [ ] 科技風場景美化
-- [ ] 手機實機測試
-- [ ] YouTube 影片
-- [ ] 作業繳交文件
+https://github.com/bryan154/1151VR-HW7-414262349-ChenChiaEn
+
+
